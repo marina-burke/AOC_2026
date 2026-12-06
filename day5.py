@@ -56,7 +56,7 @@ def route_buttons(input: int, command: str, max_length_flag: bool = False, max_l
     
     if max_length_flag and len(str(output)) > max_length:
         logger.debug(f"{output} exceeded {max_length} characters - returning {input}.")
-        output = input
+        return input
 
     return output
 
